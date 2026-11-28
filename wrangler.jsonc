@@ -8,5 +8,6 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
-  }
+  },
+  "previews": {}
 }
